@@ -2,6 +2,14 @@
 
 An antique chart of an imaginary island, laid out on a dark wooden map table. The parchment map is the main object: five hand-drawn regions, a graticule, a compass rose, sea names and a survey camp, with a field journal for the working notes.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Interactive SVG island chart with five clickable, keyboard-focusable regions
